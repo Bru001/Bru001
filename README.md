@@ -1,5 +1,5 @@
 # 👨‍💻 Bruno R. Nunes
-**`Mobile Developer`**
+**`Front-end & Mobile Developer`**
 
 Vejo o GitHub como uma mina de ouro da tecnologia, onde ideias ganham forma e projetos podem alcançar o mundo. Aqui, compartilho minhas criações e aprendizado contínuo na área de desenvolvimento mobile e front-end.
 
