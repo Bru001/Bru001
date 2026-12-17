@@ -377,7 +377,8 @@ function renderHeader(themeName, fontCss) {
   for (let r = 0; r < totalRows; r++) {
     for (let c = 0; c < totalCols; c++) {
       const randLevel = (r * 13 + c * 7) % 3;
-      out += `<rect x="${nx + c * (px + pg)}" y="${ny + r * (px + pg)}" width="${px}" height="${px}" rx="3" fill="${t.sq[randLevel]}" opacity="0.16"/>`;
+      const delay = ((c + r) * 0.025).toFixed(2);
+      out += `<rect class="sq-anim" style="animation-delay:${delay}s" x="${nx + c * (px + pg)}" y="${ny + r * (px + pg)}" width="${px}" height="${px}" rx="3" fill="${t.sq[randLevel]}" opacity="0.16"/>`;
     }
   }
 
@@ -388,7 +389,8 @@ function renderHeader(themeName, fontCss) {
       for (let c = 0; c < g[r].length; c++) {
         if (g[r][c] === '1') {
           const colIdx = cx + c;
-          out += `<rect x="${nx + colIdx * (px + pg)}" y="${ny + r * (px + pg)}" width="${px}" height="${px}" rx="3" fill="${t.sq[4]}"/>`;
+          const delay = ((colIdx + r) * 0.025).toFixed(2);
+          out += `<rect class="sq-anim" style="animation-delay:${delay}s" x="${nx + colIdx * (px + pg)}" y="${ny + r * (px + pg)}" width="${px}" height="${px}" rx="3" fill="${t.sq[4]}"/>`;
         }
       }
     }
