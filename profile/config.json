@@ -1,0 +1,24 @@
+{
+  "username": "Bru001",
+  "name": "Bruno",
+  "role": "Front-end & Mobile Developer",
+  "location": "Taquaritinga, Brasil",
+  "about": [
+    { "message": "feat: desenvolvendo um app de motos", "date": "hoje" },
+    { "message": "docs: estudando bancos de dados", "date": "esta semana" },
+    { "message": "chore: entreguei um sistema de leitura de imagens", "date": "recentemente" },
+    { "message": "init: comecei a programar", "date": "2023" }
+  ],
+  "stack": [
+    "HTML5", "CSS3", "JavaScript", "TypeScript",
+    "React", "React Native", "Expo", "Git",
+    "GitHub", "MongoDB", "VSCode"
+  ],
+  "projects": [],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/Bru001", "icon": "github" },
+    { "label": "Instagram", "url": "https://www.instagram.com/bruno.n01", "icon": "instagram" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/bruno-nunes-dev", "icon": "linkedin" },
+    { "label": "Gmail", "url": "mailto:bruno.nunes.sys@gmail.com", "icon": "gmail" }
+  ]
+}

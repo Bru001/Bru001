@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="280" viewBox="0 0 630 280">
+  <style>
+    
+    text { font-family: 'EmbeddedJetBrains', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes cycleSquare {
+      0%     { opacity: 0; transform: scale(0.45); }
+      14%    { opacity: 1; transform: scale(1.06); }
+      20%,78%{ opacity: 1; transform: scale(1); }
+      90%    { opacity: 0.15; transform: scale(0.75); }
+      100%   { opacity: 0; transform: scale(0.45); }
+    }
+    @keyframes cycleRow {
+      0%     { opacity: 0; transform: translateX(-6px); }
+      14%    { opacity: 1; transform: translateX(0); }
+      20%,78%{ opacity: 1; transform: translateX(0); }
+      90%    { opacity: 0.1; transform: translateX(4px); }
+      100%   { opacity: 0; transform: translateX(-6px); }
+    }
+    @keyframes sweepGlow {
+      0%, 62% { opacity: 0.18; }
+      70%     { opacity: 0.95; }
+      78%, 100%{ opacity: 0.18; }
+    }
+    @keyframes flipTile {
+      0%      { opacity: 0.1; transform: scaleX(0); }
+      10%     { opacity: 1; transform: scaleX(1.08); }
+      16%, 80%{ opacity: 1; transform: scaleX(1); }
+      92%     { opacity: 0.15; transform: scaleX(0); }
+      100%    { opacity: 0.1; transform: scaleX(0); }
+    }
+    @keyframes streakGlow {
+      0%, 10%  { opacity: 0; }
+      18%, 78% { opacity: 1; }
+      90%, 100%{ opacity: 0; }
+    }
+    .sq-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cycleSquare 12s ease-in-out infinite both;
+    }
+    .row-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cycleRow 12s ease-in-out infinite both;
+    }
+    .sweep {
+      animation: sweepGlow 12s ease-in-out infinite;
+    }
+    .flip-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: flipTile 12s ease-in-out infinite both;
+    }
+    .streak-anim {
+      animation: streakGlow 14s ease-in-out infinite both;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq-anim, .row-anim, .sweep, .flip-anim, .streak-anim {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="628" height="278" rx="16" fill="#0B131B" stroke="#1B2E40" stroke-width="2"/>
+  <text x="30" y="38" font-size="14" font-weight="700" fill="#7FA1BE">STATS</text><text x="600" y="38" font-size="11" fill="#7FA1BE" text-anchor="end">Sample data</text><rect class="sq-anim" style="animation-delay:0.00s" x="58" y="216" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.05s" x="58" y="198" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.10s" x="58" y="180" width="54" height="14" rx="3" fill="#1B4968"/><rect class="sq-anim" style="animation-delay:0.15s" x="58" y="162" width="54" height="14" rx="3" fill="#1B4968"/><rect class="sq-anim" style="animation-delay:0.20s" x="58" y="144" width="54" height="14" rx="3" fill="#2A7BB3"/><rect class="sq-anim" style="animation-delay:0.25s" x="58" y="126" width="54" height="14" rx="3" fill="#2A7BB3"/><rect class="sq-anim" style="animation-delay:0.30s" x="58" y="108" width="54" height="14" rx="3" fill="#38BDF8"/><rect class="sq-anim" style="animation-delay:0.35s" x="58" y="90" width="54" height="14" rx="3" fill="#38BDF8"/><text x="85" y="62" font-size="16" font-weight="700" fill="#E6F4FF" text-anchor="middle">342</text><text x="85" y="252" font-size="13" fill="#7FA1BE" text-anchor="middle">Commits</text><rect class="sq-anim" style="animation-delay:0.12s" x="170" y="216" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.17s" x="170" y="198" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.22s" x="170" y="180" width="54" height="14" rx="3" fill="#1B4968"/><rect class="sq-anim" style="animation-delay:0.27s" x="170" y="162" width="54" height="14" rx="3" fill="#1B4968"/><text x="197" y="134" font-size="16" font-weight="700" fill="#E6F4FF" text-anchor="middle">18</text><text x="197" y="252" font-size="13" fill="#7FA1BE" text-anchor="middle">PRs</text><rect class="sq-anim" style="animation-delay:0.24s" x="282" y="216" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.29s" x="282" y="198" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.34s" x="282" y="180" width="54" height="14" rx="3" fill="#1B4968"/><rect class="sq-anim" style="animation-delay:0.39s" x="282" y="162" width="54" height="14" rx="3" fill="#1B4968"/><text x="309" y="134" font-size="16" font-weight="700" fill="#E6F4FF" text-anchor="middle">12</text><text x="309" y="252" font-size="13" fill="#7FA1BE" text-anchor="middle">Issues</text><rect class="sq-anim" style="animation-delay:0.36s" x="394" y="216" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.41s" x="394" y="198" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.46s" x="394" y="180" width="54" height="14" rx="3" fill="#1B4968"/><text x="421" y="152" font-size="16" font-weight="700" fill="#E6F4FF" text-anchor="middle">9</text><text x="421" y="252" font-size="13" fill="#7FA1BE" text-anchor="middle">Stars</text><rect class="sq-anim" style="animation-delay:0.48s" x="506" y="216" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.53s" x="506" y="198" width="54" height="14" rx="3" fill="#163147"/><rect class="sq-anim" style="animation-delay:0.58s" x="506" y="180" width="54" height="14" rx="3" fill="#1B4968"/><rect class="sq-anim" style="animation-delay:0.63s" x="506" y="162" width="54" height="14" rx="3" fill="#1B4968"/><text x="533" y="134" font-size="16" font-weight="700" fill="#E6F4FF" text-anchor="middle">24</text><text x="533" y="252" font-size="13" fill="#7FA1BE" text-anchor="middle">Repos</text>
+</svg>

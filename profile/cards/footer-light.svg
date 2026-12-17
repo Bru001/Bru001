@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="82" viewBox="0 0 1280 82">
+  <style>
+    
+    text { font-family: 'EmbeddedJetBrains', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes cycleSquare {
+      0%     { opacity: 0; transform: scale(0.45); }
+      14%    { opacity: 1; transform: scale(1.06); }
+      20%,78%{ opacity: 1; transform: scale(1); }
+      90%    { opacity: 0.15; transform: scale(0.75); }
+      100%   { opacity: 0; transform: scale(0.45); }
+    }
+    @keyframes cycleRow {
+      0%     { opacity: 0; transform: translateX(-6px); }
+      14%    { opacity: 1; transform: translateX(0); }
+      20%,78%{ opacity: 1; transform: translateX(0); }
+      90%    { opacity: 0.1; transform: translateX(4px); }
+      100%   { opacity: 0; transform: translateX(-6px); }
+    }
+    @keyframes sweepGlow {
+      0%, 62% { opacity: 0.18; }
+      70%     { opacity: 0.95; }
+      78%, 100%{ opacity: 0.18; }
+    }
+    @keyframes flipTile {
+      0%      { opacity: 0.1; transform: scaleX(0); }
+      10%     { opacity: 1; transform: scaleX(1.08); }
+      16%, 80%{ opacity: 1; transform: scaleX(1); }
+      92%     { opacity: 0.15; transform: scaleX(0); }
+      100%    { opacity: 0.1; transform: scaleX(0); }
+    }
+    @keyframes streakGlow {
+      0%, 10%  { opacity: 0; }
+      18%, 78% { opacity: 1; }
+      90%, 100%{ opacity: 0; }
+    }
+    .sq-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cycleSquare 12s ease-in-out infinite both;
+    }
+    .row-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cycleRow 12s ease-in-out infinite both;
+    }
+    .sweep {
+      animation: sweepGlow 12s ease-in-out infinite;
+    }
+    .flip-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: flipTile 12s ease-in-out infinite both;
+    }
+    .streak-anim {
+      animation: streakGlow 14s ease-in-out infinite both;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq-anim, .row-anim, .sweep, .flip-anim, .streak-anim {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="1278" height="80" rx="16" fill="#F2F8FC" stroke="#CFE3F2" stroke-width="2"/>
+  
+    <text x="36" y="47" font-size="16" font-weight="700" fill="#0C1E2E">$ git push origin main</text>
+    <rect class="sq-anim" style="animation-delay:0.00s" x="290" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.05s" x="308" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.10s" x="326" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.15s" x="344" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.20s" x="362" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.25s" x="380" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.30s" x="398" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.35s" x="416" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.40s" x="434" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.45s" x="452" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.50s" x="470" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.55s" x="488" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.60s" x="506" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.65s" x="524" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.70s" x="542" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.75s" x="560" y="34" width="14" height="14" rx="3" fill="#0284C7"/><rect class="sq-anim" style="animation-delay:0.80s" x="578" y="34" width="14" height="14" rx="3" fill="#38BDF8"/><rect class="sq-anim" style="animation-delay:0.85s" x="596" y="34" width="14" height="14" rx="3" fill="#38BDF8"/><rect class="sq-anim" style="animation-delay:0.90s" x="614" y="34" width="14" height="14" rx="3" fill="#38BDF8"/><rect class="sq-anim" style="animation-delay:0.95s" x="632" y="34" width="14" height="14" rx="3" fill="#38BDF8"/>
+    <text x="1244" y="47" font-size="15" fill="#4E6D86" text-anchor="end">Everything up-to-date</text>
+  
+</svg>

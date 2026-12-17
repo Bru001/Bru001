@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="74" viewBox="0 0 300 74">
+  <style>
+    
+    text { font-family: 'EmbeddedJetBrains', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes cycleSquare {
+      0%     { opacity: 0; transform: scale(0.45); }
+      14%    { opacity: 1; transform: scale(1.06); }
+      20%,78%{ opacity: 1; transform: scale(1); }
+      90%    { opacity: 0.15; transform: scale(0.75); }
+      100%   { opacity: 0; transform: scale(0.45); }
+    }
+    @keyframes cycleRow {
+      0%     { opacity: 0; transform: translateX(-6px); }
+      14%    { opacity: 1; transform: translateX(0); }
+      20%,78%{ opacity: 1; transform: translateX(0); }
+      90%    { opacity: 0.1; transform: translateX(4px); }
+      100%   { opacity: 0; transform: translateX(-6px); }
+    }
+    @keyframes sweepGlow {
+      0%, 62% { opacity: 0.18; }
+      70%     { opacity: 0.95; }
+      78%, 100%{ opacity: 0.18; }
+    }
+    @keyframes flipTile {
+      0%      { opacity: 0.1; transform: scaleX(0); }
+      10%     { opacity: 1; transform: scaleX(1.08); }
+      16%, 80%{ opacity: 1; transform: scaleX(1); }
+      92%     { opacity: 0.15; transform: scaleX(0); }
+      100%    { opacity: 0.1; transform: scaleX(0); }
+    }
+    @keyframes streakGlow {
+      0%, 10%  { opacity: 0; }
+      18%, 78% { opacity: 1; }
+      90%, 100%{ opacity: 0; }
+    }
+    .sq-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cycleSquare 12s ease-in-out infinite both;
+    }
+    .row-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cycleRow 12s ease-in-out infinite both;
+    }
+    .sweep {
+      animation: sweepGlow 12s ease-in-out infinite;
+    }
+    .flip-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: flipTile 12s ease-in-out infinite both;
+    }
+    .streak-anim {
+      animation: streakGlow 14s ease-in-out infinite both;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq-anim, .row-anim, .sweep, .flip-anim, .streak-anim {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="298" height="72" rx="16" fill="#0B131B" stroke="#1B2E40" stroke-width="2"/>
+  
+    <g transform="translate(28, 25) scale(1)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#0A66C2"/></g>
+    <text x="68" y="43" font-size="18" font-weight="700" fill="#E6F4FF">LinkedIn</text>
+  
+</svg>

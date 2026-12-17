@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="164" viewBox="0 0 630 164">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "JetBrains Mono", monospace; }
+    @keyframes wavePop {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      20% { transform: scale(1.14); opacity: 1; }
+      35% { transform: scale(0.92); opacity: 0.45; }
+      55% { transform: scale(1.05); opacity: 1; }
+    }
+    @keyframes waveFade {
+      0%, 100% { transform: translateY(0px); opacity: 1; }
+      25% { transform: translateY(-3px); opacity: 1; }
+      40% { transform: translateY(1px); opacity: 0.55; }
+      60% { transform: translateY(0px); opacity: 1; }
+    }
+    @keyframes pulseHead {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.38); opacity: 0.72; }
+    }
+    .p { transform-box: fill-box; transform-origin: center; animation: wavePop 5.5s ease-in-out infinite; }
+    .f { transform-box: fill-box; transform-origin: center; animation: waveFade 5.5s ease-in-out infinite; }
+    .head-dot { transform-box: fill-box; transform-origin: center; animation: pulseHead 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .p, .f, .head-dot { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect x="1" y="1" width="628" height="162" rx="16" fill="#F2F8FC" stroke="#CFE3F2" stroke-width="2"/>
+  
+    <text x="30" y="42" font-size="20" font-weight="700" fill="#0C1E2E">Profile README</text>
+    <circle cx="572" cy="36" r="6" fill="#F7DF1E"/>
+    <text x="586" y="41" font-size="12" fill="#4E6D86">JavaScript</text>
+    <text x="30" y="76" font-size="14" fill="#4E6D86">Cards SVG em grade animados gerados com Node.js e GitHub A</text>
+    <rect x="30" y="114" width="96" height="24" rx="6" fill="#DCEAF5" stroke="#CFE3F2"/>
+      <text x="78" y="130" font-size="12" fill="#4E6D86" text-anchor="middle">svg</text><rect x="134" y="114" width="96" height="24" rx="6" fill="#DCEAF5" stroke="#CFE3F2"/>
+      <text x="182" y="130" font-size="12" fill="#4E6D86" text-anchor="middle">node</text><rect x="238" y="114" width="96" height="24" rx="6" fill="#DCEAF5" stroke="#CFE3F2"/>
+      <text x="286" y="130" font-size="12" fill="#4E6D86" text-anchor="middle">github</text>
+  
+</svg>
